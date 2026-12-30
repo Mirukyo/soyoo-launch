@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+src-tauri/target/
+src-tauri/gen/schemas/
+release-out/
+
+# Local mirror config
+.cargo/
+
+# Logs & OS junk
+*.log
+.DS_Store
+Thumbs.db
